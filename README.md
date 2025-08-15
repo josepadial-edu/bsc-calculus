@@ -1,12 +1,47 @@
-# Calculus (UGR)
+# Calculus – UGR
 
-This is a repository for the Calculus subject that I took in my first year of the Bachelor's Degree in Computer Engineering at University of Granada (UGR). Here you can find the notes that I did for this subject.
+This repository contains coursework, exercises, and projects developed for the **Calculus** course, part of the **Bachelor’s Degree in Computer Science** at the **University of Granada (UGR)**.
 
-## Contents
+---
 
-- Notes: This folder contains the notes that I took for the Calculus subject. The notes cover the basics of the fundamentals of calculus, limits, derivatives, integrals, etc.
-- Exercises: This folder contains the exercises that I did for the Calculus subject. The exercises are divided into different topics and levels of difficulty.
+## 📚 Course Overview
+This course covers the fundamentals of differential and integral calculus, providing the mathematical foundation necessary for many areas of computer science and engineering.
 
-## Contact
+### Main topics:
+- Real numbers and functions
+- Limits and continuity
+- Derivatives and applications
+- Integrals and applications
+- Sequences and series
+- Multivariable calculus basics
 
-If you have any questions or suggestions about my repository, you can contact me at joseapadialmolina@gmail.com. Thank you for visiting my GitHub profile. 😊
+---
+
+## 📂 Repository Structure
+- `Apuntes/` → Additional material (cheat sheets, formula summaries)
+- `Parcticas/` → Solved practice problems
+
+---
+
+## 🛠️ Tools & Languages
+- **LaTeX** → For typesetting notes and assignments
+- **Python / SymPy** → For symbolic and numerical computation
+- **Octave / MATLAB** → For solving mathematical problems
+
+---
+
+## 📅 Academic Context
+- **Degree:** Bachelor’s in Computer Science (UGR)
+- **Year:** 1st year
+- **Semester:** 1st
+- **Department:** Mathematics
+
+---
+
+[![Back to Index](https://img.shields.io/badge/←%20Back_to_Index-2ea44f?style=for-the-badge)](https://github.com/josepadial-edu/bachelor-computer-science-index)
+
+---
+
+## 📬 Contact
+For questions or suggestions:  
+🔗 [GitHub Profile – josepadial](https://github.com/josepadial)
